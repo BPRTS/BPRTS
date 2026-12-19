@@ -1,5 +1,5 @@
 ## Hi there 👋
-![setup.jpg]([https://github.com/BPRTS/BPRTS/blob/main/setup.jpg](https://github.com/BPRTS/BPRTS/blob/main/setup.jpg?raw=true))
+![setup.jpg](https://github.com/BPRTS/BPRTS/blob/main/setup.jpg?raw=true)
 
 
 ![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
