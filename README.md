@@ -1,8 +1,10 @@
 ## Hi there 👋
 
 ![](https://github.com/BPRTS/BPRTS/blob/main/media/images/logo.png?raw=true)
-Bas  
+<h1 style="font-size: 12px"> 
+Bas 
 Peters
+</h1>
 
 Producer  
 Programmer  
