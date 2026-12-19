@@ -11,12 +11,14 @@
             "id": "81bbb84270342631",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "media/images/logo.png"
+                "file": "README.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "logo"
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ]
@@ -97,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -157,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "media/images/logo.jpg",
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -195,11 +198,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b57209894a5b085b",
+  "active": "81bbb84270342631",
   "lastOpenFiles": [
     "media/images/logo.png",
-    "README.md",
     "media/images/logo.jpg",
+    "README.md",
     "media/images/portfolio.jpg",
     "media/images/setup.jpg",
     "media/images",

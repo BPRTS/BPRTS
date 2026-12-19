@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![](https://github.com/BPRTS/BPRTS/blob/main/media/images/logo.jpg?raw=true)
+![](https://github.com/BPRTS/BPRTS/blob/main/media/images/logo.png?raw=true)
 Bas  
 Peters
 
