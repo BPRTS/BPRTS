@@ -1,7 +1,6 @@
 ## Hi there 👋
 ![setup.jpg](https://github.com/BPRTS/BPRTS/blob/main/setup.jpg?raw=true)
 
-
 ![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
 <a href="https://github.com/BPRTS" style="text-decoration: none; color: white;">BPRTS</a>
 **BPRTS/BPRTS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
