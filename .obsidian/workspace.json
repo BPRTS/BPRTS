@@ -174,7 +174,8 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -193,10 +194,12 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "3984a6e56b170140",
+  "active": "81bbb84270342631",
   "lastOpenFiles": [
-    "media/images/me-short.png",
+    "media/poster/bprts-poster.jpg",
     "README.md",
+    "media/poster",
+    "media/images/me-short.png",
     "media/images/logo.png",
     "media/images/logo.jpg",
     "media/images/portfolio.jpg",
