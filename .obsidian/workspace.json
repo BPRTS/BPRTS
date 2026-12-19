@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "README.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -198,8 +198,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "81bbb84270342631",
+  "active": "b57209894a5b085b",
   "lastOpenFiles": [
+    "media/images/logo.jpg",
     "media/images/portfolio.jpg",
     "media/images/setup.jpg",
     "README.md",

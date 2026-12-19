@@ -1,4 +1,9 @@
 ## Hi there 👋
 
-![portfolio](https://github.com/BPRTS/BPRTS/blob/main/media/images/portfolio.jpg?raw=true)
+Bas  
+Peters
+
+Producer  
+Programmer  
+Entrepreneur![portfolio](https://github.com/BPRTS/BPRTS/blob/main/media/images/portfolio.jpg?raw=true)
 ![setup](https://github.com/BPRTS/BPRTS/blob/main/media/images/setup.jpg?raw=true)
