@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "README.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -94,6 +94,40 @@
         "type": "tabs",
         "children": [
           {
+            "id": "3984a6e56b170140",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "ab8a65edb36bba1c",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1797695746683-boy7mk2",
+                      "conversationId": "conv-1797695795792-wjn0t68ss"
+                    }
+                  ],
+                  "activeTabId": "tab-1797695746683-boy7mk2",
+                  "expandedTitleTabIds": [
+                    "tab-1797695746683-boy7mk2"
+                  ]
+                }
+              },
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          },
+          {
             "id": "bcc9d6647e27ea18",
             "type": "leaf",
             "state": {
@@ -126,35 +160,6 @@
             }
           },
           {
-            "id": "549507cd7233777d",
-            "type": "leaf",
-            "state": {
-              "type": "tag",
-              "state": {
-                "sortOrder": "frequency",
-                "useHierarchy": true,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-tags",
-              "title": "Tags"
-            }
-          },
-          {
-            "id": "d0863bd5dd990cc5",
-            "type": "leaf",
-            "state": {
-              "type": "all-properties",
-              "state": {
-                "sortOrder": "frequency",
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-archive",
-              "title": "All properties"
-            }
-          },
-          {
             "id": "7bd9a58b02d5d649",
             "type": "leaf",
             "state": {
@@ -168,23 +173,13 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "3984a6e56b170140",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 334.699951171875
+    "width": 350.699951171875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -195,12 +190,12 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "realclaudian:Open Claudian": false
     }
   },
-  "active": "81bbb84270342631",
+  "active": "ab8a65edb36bba1c",
   "lastOpenFiles": [
-    "media/images/me-short.png",
     "media/images/me-short.png",
     "README.md",
     "media/images/logo.png",
