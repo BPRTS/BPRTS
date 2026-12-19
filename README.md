@@ -1,4 +1,5 @@
 ## Hi there 👋
+![[setup.jpg]]
 
 ![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
 <a href="https://github.com/BPRTS" style="text-decoration: none; color: white;">BPRTS</a>
