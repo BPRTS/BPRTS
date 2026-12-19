@@ -11,14 +11,12 @@
             "id": "81bbb84270342631",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false
+                "file": "media/images/logo.png"
               },
-              "icon": "lucide-file",
-              "title": "README"
+              "icon": "lucide-image",
+              "title": "logo"
             }
           }
         ]
@@ -99,7 +97,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -160,7 +157,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "media/images/logo.jpg",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -200,10 +197,11 @@
   },
   "active": "b57209894a5b085b",
   "lastOpenFiles": [
+    "media/images/logo.png",
+    "README.md",
     "media/images/logo.jpg",
     "media/images/portfolio.jpg",
     "media/images/setup.jpg",
-    "README.md",
     "media/images",
     "media",
     "BPRTS/README.md",
