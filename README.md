@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <img src="media/images/logo.png" width="160" alt="Logo">
 
 ___

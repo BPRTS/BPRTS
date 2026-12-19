@@ -174,8 +174,7 @@
               "title": "Outline"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -194,7 +193,7 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "ab8a65edb36bba1c",
+  "active": "3984a6e56b170140",
   "lastOpenFiles": [
     "media/images/me-short.png",
     "README.md",
